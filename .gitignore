@@ -1,0 +1,60 @@
+# Local configuration and credentials
+.env
+.env.*
+*.env
+!/.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Hub data, SQLite sidecars, logs and backups
+*.sqlite*
+*.db
+*.db-*
+*.sql
+*.log
+*.log.*
+*.pid
+*.bak
+
+# Python and test environments
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+test-results/
+playwright-report/
+
+# Local packaging and generated archives
+/.release-work/
+*.zip
+/dist/
+/build/
+
+# Original starter, design references and private development notes
+/starter/
+/design/
+/AGENTS.md
+/PROMPT.md
+/docs/PRODUCT.md
+/docs/ARCHITECTURE.md
+/docs/DESIGN.md
+
+# Keep live LAN screenshots private. README images live in docs/screenshots/.
+/previews/
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
